@@ -20,7 +20,7 @@ if (id) {
 // Tap the photo, hear a woof (browsers only allow sound after a tap)
 const woofButton = document.getElementById('woof');
 if (woofButton) {
-  const woof = new Audio('assets/woof.wav?v=2');
+  const woof = new Audio('assets/woof.wav?v=3');
   woof.preload = 'auto';
   woofButton.addEventListener('click', () => {
     woof.currentTime = 0;
