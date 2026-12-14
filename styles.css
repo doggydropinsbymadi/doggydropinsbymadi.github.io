@@ -7,7 +7,7 @@
   --butter: #f6c85f;
   --display: "Young Serif", Georgia, serif;
   --body: "Figtree", system-ui, -apple-system, "Segoe UI", sans-serif;
-  --dock: 7rem;
+  --dock: 5.5rem;
 }
 
 * { box-sizing: border-box; margin: 0; padding: 0; }
