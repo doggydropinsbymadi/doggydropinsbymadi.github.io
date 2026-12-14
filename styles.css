@@ -121,12 +121,3 @@ section { text-align: center; }
 .dock.soon { display: block; text-align: center; padding-top: .7rem; }
 .dock.soon a { flex-direction: row; gap: .6rem; min-height: 3.6rem; max-width: 24rem; margin: 0 auto; background: var(--clay); color: var(--paper); font-size: 1.15rem; border-radius: 99px; }
 .dock.soon p { font-size: .8rem; margin-top: .35rem; color: var(--pine); }
-
-/* Tap Madi's photo for a woof */
-button.photo { display: block; padding: 0; border: 0; background: none; color: inherit; font: inherit; cursor: pointer; }
-button.photo.woofed { animation: wiggle .5s ease; }
-.woof-hint { font-size: .8rem; margin: -.4rem 0 .9rem; color: var(--butter); }
-@keyframes wiggle { 25% { transform: rotate(-3deg) scale(1.04); } 70% { transform: rotate(3deg) scale(1.04); } }
-@media (prefers-reduced-motion: reduce) { button.photo.woofed { animation: none; } }
-
-.credit { font-size: .8rem; margin: .75rem 0; }

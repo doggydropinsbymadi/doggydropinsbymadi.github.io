@@ -16,25 +16,3 @@ if (id) {
   });
   slot.replaceChildren(frame);
 }
-
-// Woof half a second after the page loads, and again whenever the photo is tapped
-const woofButton = document.getElementById('woof');
-if (woofButton) {
-  const woof = new Audio('assets/woof.mp3?v=7');
-  woof.preload = 'auto';
-  const bark = () => {
-    woof.currentTime = 0;
-    return woof.play().then(() => {
-      woofButton.classList.remove('rise', 'woofed');
-      void woofButton.offsetWidth; // restart the wiggle
-      woofButton.classList.add('woofed');
-    });
-  };
-  // Most phones block sound until the visitor touches the page, so if the timed
-  // woof is refused, bark on their first tap instead.
-  const events = ['click', 'touchend'];
-  const stopWaiting = () => events.forEach((e) => document.removeEventListener(e, onFirstTap));
-  const onFirstTap = () => bark().then(stopWaiting, () => {});
-  setTimeout(() => bark().catch(() => events.forEach((e) => document.addEventListener(e, onFirstTap))), 500);
-  woofButton.addEventListener('click', () => { stopWaiting(); bark().catch(() => {}); });
-}
