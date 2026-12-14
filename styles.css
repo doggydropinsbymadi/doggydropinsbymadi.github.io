@@ -7,7 +7,7 @@
   --butter: #f6c85f;
   --display: "Young Serif", Georgia, serif;
   --body: "Figtree", system-ui, -apple-system, "Segoe UI", sans-serif;
-  --dock: 6.25rem;
+  --dock: 7rem;
 }
 
 * { box-sizing: border-box; margin: 0; padding: 0; }
@@ -43,7 +43,7 @@ section { padding-top: 2.5rem; }
 h2 { font-size: 1.65rem; color: var(--pine); margin-bottom: 1rem; }
 
 .services { background: var(--paper); border-radius: 1.25rem; padding: .25rem 1.1rem; box-shadow: 0 2px 0 #e7dabf; }
-.services li { display: grid; grid-template-columns: 2.25rem 1fr auto; gap: .85rem; align-items: start; padding: 1.1rem 0; }
+.services li { display: grid; grid-template-columns: 2.25rem 1fr; gap: .85rem; align-items: start; padding: 1.1rem 0; }
 .services li + li { border-top: 2px dotted #dccbaa; }
 .services svg { width: 2.25rem; height: 2.25rem; color: var(--clay); }
 .services h3 { font-size: 1.15rem; }
@@ -106,3 +106,18 @@ dialog::backdrop { background: rgb(20 40 32 / .6); }
 
 #calendar iframe { display: block; width: 100%; height: 24rem; border: 0; border-radius: 1.25rem; background: var(--paper); }
 .cal-wait { background: var(--paper); border-radius: 1.25rem; padding: 2rem 1rem; text-align: center; box-shadow: 0 2px 0 #e7dabf; }
+
+/* Paw prints: faint pattern behind the hero, a walking trail between sections */
+.hero {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='96' height='96'%3E%3Cg fill='%23fbf3e4' fill-opacity='.07'%3E%3Cg id='p' transform='translate(10 10) rotate(-20 12 12)'%3E%3Ccircle cx='5' cy='10' r='2.4'/%3E%3Ccircle cx='9.5' cy='5.5' r='2.4'/%3E%3Ccircle cx='14.5' cy='5.5' r='2.4'/%3E%3Ccircle cx='19' cy='10' r='2.4'/%3E%3Cellipse cx='12' cy='16' rx='6' ry='4.8'/%3E%3C/g%3E%3Cg transform='translate(58 56) rotate(25 12 12)'%3E%3Ccircle cx='5' cy='10' r='2.4'/%3E%3Ccircle cx='9.5' cy='5.5' r='2.4'/%3E%3Ccircle cx='14.5' cy='5.5' r='2.4'/%3E%3Ccircle cx='19' cy='10' r='2.4'/%3E%3Cellipse cx='12' cy='16' rx='6' ry='4.8'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+}
+section { text-align: center; }
+.services { text-align: left; }
+.trail { display: flex; justify-content: center; gap: 1.1rem; padding-top: 2.25rem; color: var(--clay); opacity: .55; }
+.trail svg { width: 1.35rem; height: 1.35rem; transform: translateY(-.35rem) rotate(75deg); }
+.trail svg:nth-child(even) { transform: translateY(.35rem) rotate(105deg); }
+.trail + section { padding-top: 1.5rem; }
+
+.dock.soon { display: block; text-align: center; padding-top: .7rem; }
+.dock.soon a { flex-direction: row; gap: .6rem; min-height: 3.6rem; max-width: 24rem; margin: 0 auto; background: var(--clay); color: var(--paper); font-size: 1.15rem; border-radius: 99px; }
+.dock.soon p { font-size: .8rem; margin-top: .35rem; color: var(--pine); }
