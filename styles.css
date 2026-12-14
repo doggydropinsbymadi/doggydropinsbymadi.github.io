@@ -128,3 +128,5 @@ button.photo.woofed { animation: wiggle .5s ease; }
 .woof-hint { font-size: .8rem; margin: -.4rem 0 .9rem; color: var(--butter); }
 @keyframes wiggle { 25% { transform: rotate(-3deg) scale(1.04); } 70% { transform: rotate(3deg) scale(1.04); } }
 @media (prefers-reduced-motion: reduce) { button.photo.woofed { animation: none; } }
+
+.credit { font-size: .8rem; margin: .75rem 0; }

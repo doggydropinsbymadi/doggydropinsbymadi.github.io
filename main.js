@@ -20,7 +20,7 @@ if (id) {
 // Woof half a second after the page loads, and again whenever the photo is tapped
 const woofButton = document.getElementById('woof');
 if (woofButton) {
-  const woof = new Audio('assets/woof.wav?v=6');
+  const woof = new Audio('assets/woof.mp3?v=7');
   woof.preload = 'auto';
   const bark = () => {
     woof.currentTime = 0;
