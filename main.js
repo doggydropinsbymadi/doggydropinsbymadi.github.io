@@ -17,9 +17,11 @@ if (id) {
   slot.replaceChildren(frame);
 }
 
-// Woof half a second after the page loads, and again whenever the photo is tapped
+// Woof: a "Tap to meet Madi" screen on arrival (phones only allow sound after a
+// tap), and again whenever her photo is tapped
 const woofButton = document.getElementById('woof');
 if (woofButton) {
+  const greet = document.getElementById('greet');
   const woof = new Audio('assets/woof.mp3?v=7');
   woof.preload = 'auto';
   const bark = () => {
@@ -30,11 +32,12 @@ if (woofButton) {
       woofButton.classList.add('woofed');
     });
   };
-  // Most phones block sound until the visitor touches the page, so if the timed
-  // woof is refused, bark on their first tap instead.
-  const events = ['click', 'touchend'];
-  const stopWaiting = () => events.forEach((e) => document.removeEventListener(e, onFirstTap));
-  const onFirstTap = () => bark().then(stopWaiting, () => {});
-  setTimeout(() => bark().catch(() => events.forEach((e) => document.addEventListener(e, onFirstTap))), 500);
-  woofButton.addEventListener('click', () => { stopWaiting(); bark().catch(() => {}); });
+  woofButton.addEventListener('click', () => bark().catch(() => {}));
+  if (greet) {
+    greet.hidden = false;
+    // The screen always closes on a tap, even if the sound fails
+    greet.addEventListener('click', () => { greet.hidden = true; bark().catch(() => {}); });
+    // Phones that do allow sound on load bark by themselves and skip the screen
+    setTimeout(() => { if (!greet.hidden) bark().then(() => { greet.hidden = true; }, () => {}); }, 500);
+  }
 }
