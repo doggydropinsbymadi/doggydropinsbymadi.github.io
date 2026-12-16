@@ -176,9 +176,9 @@ legend { margin-bottom: .4rem; }
 .request small { font-weight: 600; font-size: .8rem; opacity: .7; }
 #pets:not(:empty) { margin-bottom: .75rem; }
 #pets li { display: grid; grid-template-columns: auto 1fr auto; align-items: center; gap: .8rem; margin-top: .6rem; padding: .75rem .5rem .75rem .8rem; background: var(--cream); border: 2px solid #e7dabf; border-radius: 1.25rem; overflow-wrap: anywhere; }
-.avatar { display: grid; place-items: center; flex: none; width: 3.5rem; height: 3.5rem; border-radius: 50%; overflow: hidden; background: var(--clay); color: var(--paper); }
+.avatar { position: relative; display: grid; place-items: center; flex: none; width: 3.5rem; height: 3.5rem; border-radius: 50%; overflow: hidden; background: var(--clay); color: var(--paper); }
 .avatar svg { width: 2.25rem; height: 2.25rem; }
-.avatar img { width: 100%; height: 100%; object-fit: cover; }
+.avatar img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
 .spot { position: relative; display: flex; flex-direction: column; align-items: center; gap: .4rem; width: max-content; max-width: 100%; margin: 0 auto .75rem; font-weight: 800; font-size: .9rem; color: var(--pine); }
 .spot .avatar { width: 5.5rem; height: 5.5rem; }
 .spot .avatar svg { width: 3.25rem; height: 3.25rem; }
