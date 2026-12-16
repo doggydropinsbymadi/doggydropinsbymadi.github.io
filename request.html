@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Request a visit | Doggy Drop-Ins by Madi</title>
+  <meta name="theme-color" content="#1f4d3f">
+  <meta name="robots" content="noindex">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <!-- Loaded without blocking the first paint -->
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;800&family=Young+Serif&display=swap" media="print" onload="this.media='all'">
+  <link rel="stylesheet" href="styles.css?v=23">
+</head>
+<body class="request">
+
+<svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-paw" viewBox="0 0 24 24" fill="currentColor"><ellipse cx="5" cy="10.5" rx="2.1" ry="2.7"/><ellipse cx="9.3" cy="5.8" rx="2.1" ry="2.8"/><ellipse cx="14.7" cy="5.8" rx="2.1" ry="2.8"/><ellipse cx="19" cy="10.5" rx="2.1" ry="2.7"/><path d="M12 11c3 0 6 4.3 6 7 0 1.8-1.4 2.6-3 2.6-1.2 0-1.9-.6-3-.6s-1.8.6-3 .6c-1.6 0-3-.8-3-2.6 0-2.7 3-7 6-7z"/></symbol>
+  <symbol id="i-dog" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 6c2-2 8-2 10 0l1 8c0 4-3 7-6 7s-6-3-6-7z"/><path d="M7 6L3 7l-1 7 4 1M17 6l4 1 1 7-4 1"/><path d="M9.5 11h.01M14.5 11h.01M10.5 15h3L12 16.5z"/></symbol>
+  <symbol id="i-cat" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 3l5 3h6l5-3v10c0 5-4 8-8 8s-8-3-8-8z"/><path d="M9 12h.01M15 12h.01M11 15.5h2l-1 1zM2 15l5 .5M22 15l-5 .5"/></symbol>
+  <symbol id="i-rabbit" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 11C6 8 6 2 8 2s3 5 3 8M15 11c3-3 3-9 1-9s-3 5-3 8"/><ellipse cx="12" cy="16" rx="6" ry="5.5"/><path d="M10 15h.01M14 15h.01M11 18h2"/></symbol>
+  <symbol id="i-bird" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 14a7 7 0 0 0 14 0V9a5 5 0 0 0-10 0L2 18z"/><path d="M19 8l3 1.5-3 1.5M15 8.5h.01M10 21v1M14 21v1"/></symbol>
+  <symbol id="i-fish" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12c4-7 11-7 15 0-4 7-11 7-15 0z"/><path d="M18 12l4-4v8zM8 10.5h.01"/></symbol>
+  <symbol id="i-lizard" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2c2 0 3 2 2 4v9c0 3 1 5 4 5 2 0 2-3 0-3M12 2c-2 0-3 2-2 4v9"/><path d="M10 8H6L4 5M14 8h4l2-3M10 14H6l-2 3M14 14h4l2 3M10 15c0 2 1 3 2 3s2-1 2-3"/></symbol>
+</svg>
+
+<header class="hero">
+  <a class="back" href="./">&larr; Back</a>
+  <svg class="mark" aria-hidden="true"><use href="#i-paw"/></svg>
+  <h1 class="rise">Request a visit</h1>
+  <p class="tagline rise d1">Save your pet a spot for 2027, or just say hi.</p>
+</header>
+
+<main>
+  <form id="request" data-photos="https://script.google.com/macros/s/AKfycbyhXzM1RAN703kYY-AjjqRyQ9RnRkXML7YRGFIneTES2kxHRGGDzVGOI-ftQ845SQ/exec" action="https://docs.google.com/forms/d/e/1FAIpQLSe-4afSuoZDuK4XuEFlAnhnWfaH1VSVKmnUEcZshmNi2f0pZA/formResponse" method="post">
+    <label class="field">Your name
+      <input name="entry.1889939009" autocomplete="name" required>
+    </label>
+    <label class="field">Phone number
+      <input name="entry.658562502" type="tel" autocomplete="tel" required>
+    </label>
+    <fieldset>
+      <legend>Your pets <small>optional</small></legend>
+      <ul id="pets" aria-live="polite"></ul>
+      <div class="pet">
+        <label class="spot">
+          <span class="avatar"><svg aria-hidden="true"><use id="pet-icon" href="#i-paw"/></svg><img id="preview" alt="" hidden></span>
+          <span id="photo-text" hidden>Add a photo</span>
+          <input id="photo" type="file" accept="image/*" disabled>
+        </label>
+        <label class="field">Name
+          <input id="pet-name" autocapitalize="words" name="entry.1144914545">
+        </label>
+        <div class="chips" role="group" aria-label="What kind of animal?"><label><input type="radio" name="animal" value="Dog"><span>Dog</span></label><label><input type="radio" name="animal" value="Cat"><span>Cat</span></label><label><input type="radio" name="animal" value="Other"><span>Other</span></label></div>
+        <input id="other" name="other" aria-label="What kind of animal is it?" placeholder="What kind of animal?" hidden>
+        <label class="field">Breed or type
+          <input id="breed" autocapitalize="words" name="breed">
+        </label>
+        <button type="button" id="add-pet">+ Add this pet</button>
+      </div>
+    </fieldset>
+    <label class="field">Anything we should know? <small>optional</small>
+      <textarea name="entry.8256170" rows="4"></textarea>
+    </label>
+    <fieldset>
+      <legend>Want a spot in 2027? <small>optional</small></legend>
+      <div class="chips"><label><input type="radio" name="entry.1107342048" value="Yes"><span>Yes</span></label><label><input type="radio" name="entry.1107342048" value="Maybe"><span>Maybe</span></label><label><input type="radio" name="entry.1107342048" value="Just saying hi"><span>Just saying hi</span></label></div>
+    </fieldset>
+    <fieldset>
+      <legend>Can we quote your message on our website? <small>optional</small></legend>
+      <div class="chips"><label><input type="radio" name="entry.2008393092" value="Yes"><span>Yes</span></label><label><input type="radio" name="entry.2008393092" value="No"><span>No</span></label></div>
+    </fieldset>
+    <p class="error" role="alert" hidden>That didn't send. Check your connection and try again.</p>
+    <button class="send"><svg aria-hidden="true"><use href="#i-paw"/></svg>Send request</button>
+    <p class="fine">Nothing is booked until we both say yes. We only use your info to contact you about openings.</p>
+  </form>
+
+  <div id="sent" tabindex="-1" hidden>
+    <svg aria-hidden="true"><use href="#i-paw"/></svg>
+    <h2>Request sent</h2>
+    <p>Thank you! You'll get a message to talk schedule and details.</p>
+    <a href="./">Back to the main page</a>
+  </div>
+</main>
+
+<script src="request.js?v=5" defer></script>
+</body>
+</html>
