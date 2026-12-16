@@ -147,3 +147,7 @@ section { text-align: center; }
 .quotes li { background: var(--paper); border-radius: 1.1rem; padding: 1rem 1.2rem; box-shadow: 0 2px 0 #e7dabf; }
 .quotes blockquote { font-family: var(--display); font-size: 1.1rem; }
 .quotes p { margin-top: .4rem; font-weight: 600; font-size: .9rem; color: var(--clay); }
+
+/* Design check: easier-to-read price units, full-size tap target in the footer */
+.services .price small { font-size: .875rem; opacity: 1; }
+#about-open { min-height: 2.75rem; }
