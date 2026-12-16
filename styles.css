@@ -121,3 +121,29 @@ section { text-align: center; }
 .dock.soon { display: block; text-align: center; padding-top: .7rem; }
 .dock.soon a { flex-direction: row; gap: .6rem; min-height: 3.6rem; max-width: 24rem; margin: 0 auto; background: var(--clay); color: var(--paper); font-size: 1.15rem; border-radius: 99px; }
 .dock.soon p { font-size: .8rem; margin-top: .35rem; color: var(--pine); }
+
+/* Rates, pets, booking steps, bio and client quotes */
+.services li { grid-template-columns: 2.25rem 1fr auto; }
+.services .price { white-space: nowrap; font-size: 1.45rem; }
+.services .price small { color: var(--ink); opacity: .75; }
+
+.pets { display: grid; grid-template-columns: 1fr 1fr; gap: .6rem; text-align: center; }
+.pets li { background: var(--paper); border-radius: 1rem; padding: .9rem .5rem; font-weight: 800; color: var(--pine); box-shadow: 0 2px 0 #e7dabf; }
+.pets li small { display: block; font-weight: 600; font-size: .85rem; color: var(--ink); }
+.pets .wide { grid-column: 1 / -1; background: var(--pine); color: var(--cream); }
+.fine { font-size: .85rem; margin-top: .75rem; color: var(--pine); }
+
+.steps { background: var(--paper); border-radius: 1.25rem; padding: .25rem 1.1rem; box-shadow: 0 2px 0 #e7dabf; text-align: left; }
+.steps li { display: grid; grid-template-columns: 2.25rem 1fr; gap: .85rem; align-items: center; padding: 1rem 0; }
+.steps li + li { border-top: 2px dotted #dccbaa; }
+.steps span { width: 2.25rem; height: 2.25rem; border-radius: 50%; background: var(--clay); color: var(--paper); display: grid; place-items: center; font: 800 1rem var(--body); }
+.steps h3 { font-size: 1.1rem; }
+.steps p { font-size: .95rem; }
+
+.bio { font-family: var(--display); font-size: 1.15rem; line-height: 1.45; background: #fdeab9; border-radius: 1.25rem 0.25rem 1.25rem 1.25rem; padding: 1.25rem 1.3rem; text-align: left; }
+#bio-h + .bio + .fine { text-align: right; }
+
+.quotes { display: grid; gap: .75rem; text-align: left; }
+.quotes li { background: var(--paper); border-radius: 1.1rem; padding: 1rem 1.2rem; box-shadow: 0 2px 0 #e7dabf; }
+.quotes blockquote { font-family: var(--display); font-size: 1.1rem; }
+.quotes p { margin-top: .4rem; font-weight: 600; font-size: .9rem; color: var(--clay); }

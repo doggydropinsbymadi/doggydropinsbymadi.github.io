@@ -25,7 +25,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <!-- Loaded without blocking the first paint -->
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;800&family=Young+Serif&display=swap" media="print" onload="this.media='all'">
-  <link rel="stylesheet" href="styles.css?v=12">
+  <link rel="stylesheet" href="styles.css?v=13">
 </head>
 <body>
 
@@ -68,8 +68,9 @@
         <svg aria-hidden="true"><use href="#i-door"/></svg>
         <div>
           <h3>Drop-In Visits</h3>
-          <p>Food, fresh water, a potty break and some attention while you're out.</p>
+          <p>Food, fresh water, a potty break and some attention while you're out. In your home.</p>
         </div>
+        <p class="price">$35<small>per visit</small></p>
       </li>
       <li>
         <svg aria-hidden="true"><use href="#i-leash"/></svg>
@@ -77,14 +78,55 @@
           <h3>Dog Walking</h3>
           <p>A proper stretch of the legs and a good sniff around the neighborhood.</p>
         </div>
+        <p class="price">$25<small>per walk</small></p>
       </li>
       <li>
         <svg aria-hidden="true"><use href="#i-moon"/></svg>
         <div>
-          <h3>Pet Sitting</h3>
-          <p>Care while you're away, so your pet keeps their own bed and routine.</p>
+          <h3>House Sitting</h3>
+          <p>Care while you're away, so your pet keeps their own bed and routine. In your home.</p>
         </div>
+        <p class="price">$50<small>per night</small></p>
       </li>
+    </ul>
+  </section>
+
+  <div class="trail" aria-hidden="true"><svg><use href="#i-paw"/></svg><svg><use href="#i-paw"/></svg><svg><use href="#i-paw"/></svg><svg><use href="#i-paw"/></svg><svg><use href="#i-paw"/></svg></div>
+
+  <section aria-labelledby="pets-h">
+    <h2 id="pets-h">Who Madi takes care of</h2>
+    <ul class="pets">
+      <li class="wide">Cats</li>
+      <li>Dogs<small>0 to 15 lb</small></li>
+      <li>Dogs<small>16 to 40 lb</small></li>
+      <li>Dogs<small>41 to 100 lb</small></li>
+      <li>Dogs<small>101 lb and up</small></li>
+    </ul>
+    <p class="fine">House sitting is one booking per night, so every pup gets full attention.</p>
+  </section>
+
+  <section aria-labelledby="how-h">
+    <h2 id="how-h">How booking works</h2>
+    <ol class="steps">
+      <li><span>1</span><div><h3>Send a request</h3><p>Tap Request Madi and tell her about your pup.</p></div></li>
+      <li><span>2</span><div><h3>Madi reaches out</h3><p>She'll message you to talk schedule and details.</p></div></li>
+      <li><span>3</span><div><h3>Confirm</h3><p>Nothing is booked until you and Madi both say yes.</p></div></li>
+    </ol>
+  </section>
+
+  <section aria-labelledby="bio-h">
+    <h2 id="bio-h">About Madi</h2>
+    <blockquote class="bio">"I've taken care of all sorts of pets my entire life and have loved every minute of it, no matter how challenging or easy it is. I want to keep helping other people's fur babies, and my clients."</blockquote>
+    <p class="fine">Madi, in her own words</p>
+  </section>
+
+  <section aria-labelledby="say-h">
+    <h2 id="say-h">What clients say</h2>
+    <ul class="quotes">
+      <li><blockquote>"Took very good care of my fur babies."</blockquote><p>Elizabeth B., house sitting</p></li>
+      <li><blockquote>"Our go-to sitter for over two years."</blockquote><p>Connor G.</p></li>
+      <li><blockquote>"My fur babies adore her."</blockquote><p>Deborah V.</p></li>
+      <li><blockquote>"I have no hesitation in recommending her."</blockquote><p>Janis G.</p></li>
     </ul>
   </section>
 
@@ -112,7 +154,7 @@
 <dialog id="about" aria-labelledby="about-h">
   <h2 id="about-h">About</h2>
   <p>Made for Madi, with love, for Christmas 2026.</p>
-  <p class="build">Build 0.9.1 <svg role="img" aria-label="Cross"><use href="#i-cross"/></svg></p>
+  <p class="build">Build 0.10.0 <svg role="img" aria-label="Cross"><use href="#i-cross"/></svg></p>
   <form method="dialog"><button>Close</button></form>
 </dialog>
 
