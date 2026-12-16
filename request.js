@@ -59,7 +59,7 @@ picker.addEventListener('change', () => {
 // Returns the Drive link for a photo, or a note that it didn't make it. The request still goes either way
 async function upload(pet) {
   try {
-    const reply = await fetch(uploadUrl, { method: 'POST', body: JSON.stringify({ name: petLine(pet), image: pet.photo.split(',')[1] }) });
+    const reply = await fetch(uploadUrl, { method: 'POST', signal: AbortSignal.timeout(30000), body: JSON.stringify({ name: petLine(pet), image: pet.photo.split(',')[1] }) });
     const { url } = await reply.json();
     if (url) return url;
   } catch { /* falls through to the note */ }
@@ -143,6 +143,7 @@ form.addEventListener('submit', async (e) => {
   const button = form.querySelector('.send');
   const error = form.querySelector('.error');
   button.disabled = true;
+  button.lastChild.textContent = 'Sending...';
   error.hidden = true;
   await reading;
   const data = new URLSearchParams(new FormData(form));
@@ -165,5 +166,6 @@ form.addEventListener('submit', async (e) => {
   } catch {
     error.hidden = false;
     button.disabled = false;
+    button.lastChild.textContent = 'Send request';
   }
 });
