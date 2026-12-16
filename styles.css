@@ -161,3 +161,6 @@ section { text-align: center; }
 .services .price { grid-area: 1 / 3; }
 .services li div p { grid-area: 2 / 2 / auto / -1; }
 .services li { row-gap: .35rem; }
+/* Smaller header so the schedule shows on the first screen */
+.photo { width: min(11rem, 50%); }
+main > section:first-child { padding-top: 1.25rem; }
